@@ -1,8 +1,11 @@
 {
-  "name": "metatrader-mcp",
+  "name": "@iflow-mcp/chymian-metatrader-mcp",
   "version": "1.0.0",
   "main": "build/index.js",
   "type": "module",
+  "bin": {
+    "iflow-mcp_chymian-metatrader-mcp": "./build/index.js"
+  },
   "directories": {
     "doc": "docs"
   },
@@ -15,7 +18,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "MetaTrader 5 MCP Server for trading operations and strategy optimization",
   "devDependencies": {
     "@modelcontextprotocol/sdk": "^1.9.0",
     "ts-node": "^10.9.2",
